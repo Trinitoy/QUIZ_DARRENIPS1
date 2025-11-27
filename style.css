@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f9f9f9;
+}
+
+header {
+    background: #ffd7d7;
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    color: rgb(226, 83, 112);
+    padding-left: 15px;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+nav a {
+    padding-right: 15px;
+    margin-left: 20px;
+    text-decoration: none;
+    color: rgb(226, 83, 112);
+}
+
+.hero {
+    padding: 30px;
+    text-align: center;
+}
+
+.katalog-index {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.produk-list,
+.tentang,
+.kontak {
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.produk-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.produk-item {
+    background: #fff;
+    padding: 20px;
+    width: fit-content;
+    height: fit-content;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.harga {
+    font-weight: bold;
+    color: #008000;
+}
+.imig {
+    height: fit-content;
+}
+
+.produk-preview {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.produk-preview img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
